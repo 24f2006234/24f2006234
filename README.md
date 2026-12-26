@@ -87,9 +87,9 @@ An explainable candidate-ranking platform. Skill-aware TF-IDF matching improved 
 <div align="center">
 
 <img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg?v=a4586600759cda2c" alt="Aniruddha's GitHub statistics" />
-<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg?v=877003d7ffd95674" alt="Aniruddha's repositories by language" />
+<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg?v=e50c1a4bafda82f3" alt="Aniruddha's repositories by language" />
 
-<img width="98%" src="./profile-summary-card-output/github_dark/0-profile-details.svg?v=da8e0518d867cab9" alt="Aniruddha's GitHub contribution activity" />
+<img width="98%" src="./profile-summary-card-output/github_dark/0-profile-details.svg?v=a6e582ead145e558" alt="Aniruddha's GitHub contribution activity" />
 
 </div>
 
